@@ -159,6 +159,7 @@
 <br>
 
 </div>
+
 ## 🛠️ 기술 스택
 
 <a name="techStack"></a>
@@ -169,22 +170,23 @@
 
 <img src="https://img.shields.io/badge/VisualStudioCode-007ACC?style=for-the-badge&logo=VisualStudioCode&logoColor=white">
 <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
-<img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white">
 <br>
 <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=white">
-<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white">
 <img src="https://img.shields.io/badge/NativeWind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
 <img src="https://img.shields.io/badge/Zustand-orange?style=for-the-badge&logo=Rss&logoColor=white">
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black">
 <br>
 
 | **Category** | **Stack** |
 |:---:|:---|
 | **Language** | TypeScript 5.8.3 |
-| **Framework** | React Native 0.78.0 (Expo SDK 52) |
-| **Library** | Zustand 5.0.6, Axios 1.10.0, NativeWind, React Navigation |
+| **Framework** | React Native 0.84.1 |
+| **Library** | Zustand 5.0.11, Axios 1.13.6, NativeWind 4.2.2, React Navigation 7.x |
+| **Push Notification** | Firebase FCM (@react-native-firebase/messaging) |
+| **Real-time** | STOMP.js 7.3.0 (WebSocket 채팅) |
+| **Camera / OCR** | react-native-vision-camera 4.7.3 |
 | **Tool** | Metro Bundler, Prettier, ESLint |
-| **IDE** | Visual Studio Code 1.103.1 |
+| **IDE** | Visual Studio Code |
 
 </div>
 
@@ -195,50 +197,27 @@
 <img src="https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=openjdk&logoColor=white">
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
 <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
-<img src="https://img.shields.io/badge/Querydsl-0769AD?style=for-the-badge&logo=jquery&logoColor=white">
+<img src="https://img.shields.io/badge/Spring_Cloud_Gateway-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
 <br>
 <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white">
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white">
 <br>
+<img src="https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white">
+<img src="https://img.shields.io/badge/ChromaDB-orange?style=for-the-badge&logo=database&logoColor=white">
+
+<br>
 
 | **Category** | **Stack** |
 |:---:|:---|
 | **Language** | Java 17 |
-| **Framework** | Spring Boot 3.5.9 |
-| **BE Stack** | Spring Data JPA, Querydsl, Apache Kafka, Spring Security, JWT |
-| **Database** | MySQL 8.0, MongoDB, Redis 7.4 |
-| **Build Tool** | Gradle 8.14.3 |
+| **Framework** | Spring Boot 3.5.11 |
+| **BE Stack** | Spring Data JPA, Spring Cloud Gateway, Spring Security, JWT, OpenFeign, Apache Kafka |
+| **Database** | MySQL 8.0 (auth·payment·travel 분리), MongoDB 7.0 (chat), Redis 7.4 |
+| **Storage** | MinIO (파일/이미지), ChromaDB (챗봇 벡터 DB) |
+| **Build Tool** | Gradle 8.14.4 |
 | **IDE** | IntelliJ IDEA 2023.3.8 (Ultimate Edition) |
-
-</div>
-
-### 🤖 AI -> 수정 필요 
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/VisualStudioCode-007ACC?style=for-the-badge&logo=VisualStudioCode&logoColor=white">
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-<br>
-<img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white">
-<img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white">
-<br>
-<img src="https://img.shields.io/badge/BentoML-FF6F00?style=for-the-badge&logo=bentoml&logoColor=white">
-<img src="https://img.shields.io/badge/ChromaDB-orange?style=for-the-badge&logo=database&logoColor=white">
-<img src="https://img.shields.io/badge/RunPod-purple?style=for-the-badge&logo=serverless&logoColor=white">
-
-<br>
-
-| **Category** | **Stack** |
-|:---:|:---|
-| **Language** | Python 3.9+ |
-| **Framework** | BentoML |
-| **Library** | PyTorch, NumPy, Pandas, ChromaDB, OpenAI CLIP |
-| **Model** | SASRec, Two-Tower Recommender |
-| **Database** | ChromaDB (Vector Store) |
-| **Deployment** | RunPod GPU Pod, Docker |
-| **IDE** | Visual Studio Code |
 
 </div>
 
@@ -247,12 +226,12 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white">
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white">
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white">
 <br>
 <img src="https://img.shields.io/badge/n8n-FF6D5B?style=for-the-badge&logo=n8n&logoColor=white">
 <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white">
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white">
 <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white">
 <br>
 <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white">
@@ -261,7 +240,7 @@
 
 <br>
 
-#### 서버 스펙 -> 확인 후 수정
+#### 서버 스펙
 | **요소** | **스펙** |
 |:---:|:---:|
 | **Provider** | AWS (Amazon Web Services) |
@@ -270,13 +249,14 @@
 
 <br>
 
-#### 사용 기술 및 도구 -> 확인 후 수정
+#### 사용 기술 및 도구
 | **Category** | **Stack** |
 |:---:|:---|
-| **Orchestration** | Kubernetes, Docker, Docker Compose |
-| **CI/CD** | Jenkins, GitLab Runner |
-| **Automation** | n8n (Workflow Automation) |
-| **Web Server** | Nginx |
+| **Containerization** | Docker, Docker Compose |
+| **CI/CD** | Jenkins Pipeline, GitLab Runner |
+| **Automation** | n8n (회비 미납 알림 자동화 워크플로우) |
+| **Web Server** | Nginx (리버스 프록시, TLS 종단) |
+| **Monitoring** | Grafana + Loki + Alloy (로그 수집 및 대시보드) |
 | **Collaboration** | Jira, Mattermost, GitLab |
 | **OS** | Ubuntu 24.04.3 LTS |
 
@@ -329,214 +309,128 @@
 - **🔄 All-in-One 관리**: 계획 수립부터 실제 결제, 정산, 결과 공유까지 앱 내에서 전 과정 관리
 
 #### 3️⃣ 커뮤니케이션 & 지능형 서비스
-- **💬 모임 전용 채팅**: 모임원 간의 원활한 소통과 의사결정을 위한 실시간 채팅 환경
-- **🤖 스마트 챗봇**: 자산 내역 조회, 일정 관리, 자주 묻는 질문을 해결해 주는 전용 챗봇
+- **💬 모임 전용 채팅**: 모임원 간의 원활한 소통과 의사결정을 위한 실시간 채팅 환경 (STOMP WebSocket)
+- **🤖 스마트 챗봇**: ChromaDB 벡터 DB + LLM 연동으로 자산 내역 조회, 회비 현황 등을 자연어로 질의응답
 - **⚙️ 자동화 워크플로우**: n8n을 활용한 지출 승인 및 알림 자동화 파이프라인 구축
 
-#### 4️⃣ 데이터 기반 금융 솔루션
-- **🛍️ 맞춤형 상품 추천**: 모임의 거래 규모와 소비 패턴을 분석하여 최적의 금융 상품 추천
-- **📈 지출 패턴 분석**: 과거 데이터를 기반으로 다음 모임의 예상 비용 및 최적 예산 제안
+#### 4️⃣ 모임 전용 카드 & 결제
+- **💳 모임 전용 카드 발급**: 그룹 계좌와 연동된 전용 카드로 투명한 지출 관리
+- **📱 QR 현장 결제**: QR 코드를 활용한 현장 결제 및 PIN 번호 인증
+- **🛒 인터넷 결제 지원**: 앱 내 인터넷 결제 플로우 통합
+- **🗳️ 지출 투표**: 큰 지출 항목에 대한 그룹 투표 기능
 
 #### 5️⃣ 보안 및 인증
 - **🔐 안전한 권한 관리**: JWT 기반 인증과 모임별 접근 권한 분리로 데이터 보안 강화
 - **🛡️ 거래 이력 추적**: 모든 지출 내역의 수정/삭제 이력을 투명하게 관리하여 신뢰도 확보
+- **📌 PIN 번호 인증**: 결제 및 주요 기능에 PIN 번호 추가 인증 적용
 
 ## 🏛️ 기능 시연
 
 <a name="feature"></a>
 
-### 🖥️ 화면 구성 및 기능 -> 수정 예정
+### 🖥️ 화면 구성 및 기능
 
 <div align="center">
 
 <table>
   <tr>
-    <td align="center" width="33%"><b>1. 인트로</b></td>
-    <td align="center" width="33%"><b>2. 메인 홀</b></td>
-    <td align="center" width="33%"><b>3. 메인 홀 조작법</b></td>
+    <td align="center" width="33%"><b>1. 스플래시 / 로그인</b></td>
+    <td align="center" width="33%"><b>2. 회원가입</b></td>
+    <td align="center" width="33%"><b>3. PIN 설정</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="./readme-assets/usescreen/capture/1_intro.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/2_main_hall.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/3_main_hall_operation.png"/></td>
-  </tr>
-
-  <tr>
-    <td align="center" width="33%"><b>4. 메인 홀 디테일</b></td>
-    <td align="center" width="33%"><b>5. 메인 홀 전시장 이동</b></td>
-    <td align="center" width="33%"><b>6. 포트폴리오 시작</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="./readme-assets/usescreen/capture/4_main_hall_detail.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/5_main_hall_move_to_exhibition.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/6_portfolio_start.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/1_splash_login.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/2_signup.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/3_pin_setup.png"/></td>
   </tr>
 
   <tr>
-    <td align="center" width="33%"><b>7. 포트폴리오 내부 1</b></td>
-    <td align="center" width="33%"><b>8. 포트폴리오 내부 2</b></td>
-    <td align="center" width="33%"><b>9. 작품 디테일 이동</b></td>
+    <td align="center" width="33%"><b>4. 홈 화면</b></td>
+    <td align="center" width="33%"><b>5. 모임 생성</b></td>
+    <td align="center" width="33%"><b>6. 모임 초대</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="./readme-assets/usescreen/capture/7_portfolio_in_1.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/8_portfolio_in_2.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/9_portfolio_in_move_to_exhibition.png"/></td>
-  </tr>
-
-  <tr>
-    <td align="center" width="33%"><b>10. 로그인 유저</b></td>
-    <td align="center" width="33%"><b>11. 작품 디테일 페이지</b></td>
-    <td align="center" width="33%"><b>12. 작가 프로필 페이지</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="./readme-assets/usescreen/capture/10_login_user.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/11_artwork_detail_page.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/12_artist_detail_page.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/4_home.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/5_group_create.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/6_group_invite.png"/></td>
   </tr>
 
   <tr>
-    <td align="center" width="33%"><b>13. 작가 프로필 팬레터</b></td>
-    <td align="center" width="33%"><b>14. 너의 취향은</b></td>
-    <td align="center" width="33%"><b>15. 너의 취향은 - 테스트</b></td>
+    <td align="center" width="33%"><b>7. 모임 대시보드</b></td>
+    <td align="center" width="33%"><b>8. 회비 납부 현황</b></td>
+    <td align="center" width="33%"><b>9. 지출 장부</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="./readme-assets/usescreen/capture/13_artist_profile_fanletter.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/14_your_persona.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/15_your_persona_test.png"/></td>
-  </tr>
-
-  <tr>
-    <td align="center" width="33%"><b>16. 너의 취향은 - 결과표</b></td>
-    <td align="center" width="33%"><b>17. 너의 취향은 - 반영피드</b></td>
-    <td align="center" width="33%"><b>18. 유저 프로필</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="./readme-assets/usescreen/capture/16_your_persona_result.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/17_your_persona_feed.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/18_user_profile.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/7_group_dashboard.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/8_due_payment.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/9_ledger.png"/></td>
   </tr>
 
   <tr>
-    <td align="center" width="33%"><b>19. 아티스트 로그인</b></td>
-    <td align="center" width="33%"><b>20. 아티스트 라운지 - 티켓</b></td>
-    <td align="center" width="33%"><b>21. 티켓 생성 1</b></td>
+    <td align="center" width="33%"><b>10. 영수증 OCR</b></td>
+    <td align="center" width="33%"><b>11. 지출 통계</b></td>
+    <td align="center" width="33%"><b>12. 모임 채팅</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="./readme-assets/usescreen/capture/19_artist_login.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/20_artist_lounge.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/21_artist_lounge_ticket_create_1.png"/></td>
-  </tr>
-
-  <tr>
-    <td align="center" width="33%"><b>22. 티켓 생성 2</b></td>
-    <td align="center" width="33%"><b>23. 티켓 발급 완료</b></td>
-    <td align="center" width="33%"><b>24. 아티스트 팬레터</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="./readme-assets/usescreen/capture/22_artist_lounge_ticket_create_2.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/23_artist_lounge_ticket_complete.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/24_artist_lounge_fanletter.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/10_receipt_ocr.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/11_analytics.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/12_group_chat.png"/></td>
   </tr>
 
   <tr>
-    <td align="center" width="33%"><b>25. 검색 페이지</b></td>
-    <td align="center" width="33%"><b>26. 404 페이지</b></td>
-    <td align="center" width="33%"><b>27. 회원가입 페이지</b></td>
+    <td align="center" width="33%"><b>13. AI 챗봇</b></td>
+    <td align="center" width="33%"><b>14. QR 현장 결제</b></td>
+    <td align="center" width="33%"><b>15. 카드 추천</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="./readme-assets/usescreen/capture/25_search_page.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/26_404_page.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/27_signup_page.png"/></td>
-  </tr>
-
-  <tr>
-    <td align="center" width="33%"><b>28. 유저 회원가입</b></td>
-    <td align="center" width="33%"><b>29. 유저 회원가입 약관</b></td>
-    <td align="center" width="33%"><b>30. 아티스트 회원가입</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="./readme-assets/usescreen/capture/28_user_signup_page.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/29_user_signup_termsandconditions.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/30_aritst_signup.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/13_chatbot.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/14_qr_payment.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/15_card_recommend.png"/></td>
   </tr>
 
   <tr>
-    <td align="center" width="33%"><b>31. 아티스트 정보 입력</b></td>
-    <td align="center" width="33%"><b>32. 아티스트 예술인 증명</b></td>
-    <td align="center" width="33%"><b>33. 아티스트 약관</b></td>
+    <td align="center" width="33%"><b>16. 출석 체크</b></td>
+    <td align="center" width="33%"><b>17. 정산</b></td>
+    <td align="center" width="33%"><b>18. 마이페이지</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="./readme-assets/usescreen/capture/31_aritst_signup_inputdata.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/32_aritst_signup_artistprove.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/33_artist_signup_termsandconditions.png"/></td>
-  </tr>
-
-  <tr>
-    <td align="center" width="33%"><b>34. 유저 취향도형</b></td>
-    <td align="center" width="33%"><b>35. 유저 티켓 등록 1</b></td>
-    <td align="center" width="33%"><b>36. 유저 티켓 등록 2</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="./readme-assets/usescreen/capture/37_user_lounge_ticket_registration_2.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/35_user_lounge_personahexagon.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/36_user_lounge_ticket_registration_1.png"/></td>
-  </tr>
-
-  <tr>
-    <td align="center" width="33%"><b>37. 유저 티켓 등록 완료</b></td>
-    <td align="center" width="33%"><b>38. 유저 라운지 - 퀴즈 1</b></td>
-    <td align="center" width="33%"><b>39. 유저 라운지 - 퀴즈 2</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="./readme-assets/usescreen/capture/38_user_lounge_ticket_registration_complete.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/39_user_lounge_quiz_1.png"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/capture/40_user_lounge_quiz_2.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/16_attendance.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/17_settle.png"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/capture/18_mypage.png"/></td>
   </tr>
 
 </table>
 
 </div>
 
-### 🖥️ 실제 기능 시연 -> 수정 예정
+### 🖥️ 실제 기능 시연
 
 <div>
 
 <table>
   <tr>
-    <td align="center" width="33%"><b>1. 인트로 홀</b></td>
-    <td align="center" width="33%"><b>2. 로그인 - 유저</b></td>
-    <td align="center" width="33%"><b>3. 로그인 - 아티스트</b></td>
+    <td align="center" width="33%"><b>1. 회원가입 & 로그인</b></td>
+    <td align="center" width="33%"><b>2. 모임 생성 & 초대</b></td>
+    <td align="center" width="33%"><b>3. 대시보드 & 회비</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="./readme-assets/usescreen/moved/intro_hall.gif"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/moved/login_out(user).gif"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/moved/login_out(artist).gif"/></td>
-  </tr>
-    <tr>
-    <td align="center" width="33%"><b>4. 프로필 페이지 - 유저</b></td>
-    <td align="center" width="33%"><b>5. 프로필 페이지 - 예술가</b></td>
-    <td align="center" width="33%"><b>6. 너의 취향은</b></td>
+    <td align="center"><img src="./readme-assets/usescreen/moved/signup_login.gif"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/moved/group_create_invite.gif"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/moved/dashboard_due.gif"/></td>
   </tr>
   <tr>
-    <td align="center"><img src="./readme-assets/usescreen/moved/profile(user).gif"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/moved/profile(artist).gif"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/moved/your_persona.gif"/></td>
-  </tr>
-    <tr>
-    <td align="center" width="33%"><b>7. 취향 도형</b></td>
-    <td align="center" width="33%"><b>8. 팬레터</b></td>
-    <td align="center" width="33%"><b>9. 리마인드 퀴즈</b></td>
+    <td align="center" width="33%"><b>4. 영수증 OCR & 지출 기록</b></td>
+    <td align="center" width="33%"><b>5. QR 결제</b></td>
+    <td align="center" width="33%"><b>6. AI 챗봇</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="./readme-assets/usescreen/moved/persona_hexagon.gif"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/moved/fan_letter.gif"/></td>
-    <td align="center"><img src="./readme-assets/usescreen/moved/remind_quiz.gif"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/moved/receipt_ocr.gif"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/moved/qr_payment.gif"/></td>
+    <td align="center"><img src="./readme-assets/usescreen/moved/chatbot.gif"/></td>
   </tr>
 </table>
 
 </div>
-
-### 🎨 화면 구성 및 기능
 
 
 ## 📂 디렉터리 구조
@@ -547,57 +441,46 @@
 
 <details align="left">
   <summary>
-    <strong>Frontend 프로젝트 구조 -> 수정 예정</strong>
+    <strong>Frontend 프로젝트 구조</strong>
   </summary>
 
 ```
-📦FE
+📦enco-frontend
+ ┣ 📂android              # Android 네이티브 코드 (Kotlin)
+ ┃ ┗ 📂app/src/main/java/com/ssafy/enco
+ ┃   ┣ 📂docScan         # 문서 스캐너 네이티브 모듈
+ ┃   ┗ 📂image           # 이미지 압축 네이티브 모듈
  ┣ 📂src
- ┃ ┣ 📂app
- ┃ ┃ ┣ 📂layouts              # AppLayout, RootLayout
- ┃ ┃ ┗ 📂router               # routes.tsx, Guard, guards.ts
- ┃ ┣ 📂components
- ┃ ┃ ┣ 📂layout               # Navbar, Footer
- ┃ ┃ ┗ 📂charts               # Radar6 등 차트 컴포넌트
- ┃ ┣ 📂features
- ┃ ┃ ┣ 📂auth                 # store / api / model
- ┃ ┃ ┣ 📂artworks             # api / model / ui
- ┃ ┃ ┣ 📂reviews              # api / model / ui
- ┃ ┃ ┣ 📂tickets              # api + resolveTicketMedia
- ┃ ┃ ┣ 📂collectbook          # api / ui
- ┃ ┃ ┗ 📂fanLetter            # api / ui
- ┃ ┣ 📂pages
- ┃ ┃ ┣ 📂home                 # Home / HomePC / HomeMobile
- ┃ ┃ ┣ 📂hall                 # Hall
- ┃ ┃ ┣ 📂exhibit              # Exhibit
- ┃ ┃ ┣ 📂search               # Search
- ┃ ┃ ┣ 📂guide                # Guide
- ┃ ┃ ┣ 📂feed                 # Feed
- ┃ ┃ ┣ 📂auth                 # Login / Signup
- ┃ ┃ ┣ 📂artworks             # ArtworkCreate/Edit/Detail
- ┃ ┃ ┣ 📂reviews              # ReviewCreate/Edit/Detail
- ┃ ┃ ┣ 📂lounge               # Lounge / LoungeIndex / user/artist
- ┃ ┃ ┣ 📂yourpreference       # YourPreference / Select / Result
- ┃ ┃ ┣ 📂profile              # Profile + tabs
- ┃ ┃ ┣ 📂fanLetter            # FanLetterCompose / MyFanLetters
- ┃ ┃ ┣ 📂legal                # PrivacyPolicy / TermsOfService
- ┃ ┃ ┗ 📂notfound             # NotFound
- ┃ ┣ 📂museum                 # three viewer scripts
- ┃ ┗ 📂shared
- ┃ ┃ ┣ 📂api                  # http wrapper
- ┃ ┃ ┗ 📂utils                # ScrollToTop 등 공통 유틸
- ┣ 📜.gitignore
- ┣ 📜.prettierrc
- ┣ 📜Dockerfile
- ┣ 📜eslint.config.js
- ┣ 📜index.html
- ┣ 📜package-lock.json
+ ┃ ┣ 📂assets             # 이미지, 폰트 등 정적 리소스
+ ┃ ┣ 📂components         # 재사용 가능한 공통 UI 컴포넌트
+ ┃ ┣ 📂config             # API 기본 설정 (Axios 인스턴스)
+ ┃ ┣ 📂constants          # 색상, 라우트명, 공통 상수
+ ┃ ┣ 📂contexts           # React Context (전역 상태)
+ ┃ ┣ 📂hooks              # 커스텀 훅 (FCM, SSE 알림 등)
+ ┃ ┣ 📂navigation         # 라우팅 설정
+ ┃ ┃ ┣ 📜RootNavigator.tsx          # 루트 스택 (인증 여부 분기)
+ ┃ ┃ ┣ 📜AuthNavigator.tsx          # 인증 플로우
+ ┃ ┃ ┣ 📜BottomNavigator.tsx        # 하단 탭 (결제·홈·마이)
+ ┃ ┃ ┣ 📜GroupStackNavigator.tsx    # 모임 관련 스택
+ ┃ ┃ ┣ 📜HomeStackNavigator.tsx     # 홈 스택
+ ┃ ┃ ┣ 📜OnsitePaymentNavigator.tsx # 현장 결제 스택
+ ┃ ┃ ┗ 📜InternetPaymentNavigator.tsx # 인터넷 결제 스택
+ ┃ ┣ 📂screens            # 화면 컴포넌트
+ ┃ ┃ ┣ 📜SplashScreen.tsx
+ ┃ ┃ ┣ 📜HomeScreen.tsx
+ ┃ ┃ ┣ 📂auth             # 로그인, 회원가입, PIN 설정, 재인증
+ ┃ ┃ ┣ 📂group            # 모임 대시보드, 채팅, 장부, 회비, 정산, 투표 등
+ ┃ ┃ ┣ 📂payment          # 결제 시작, 그룹 선택
+ ┃ ┃ ┣ 📂receipt          # 영수증 OCR (정산용 / 거래용)
+ ┃ ┃ ┣ 📂admin            # 관리자 화면 (카드, 회원, 영수증, 정산, 알림)
+ ┃ ┃ ┗ 📂user             # 마이페이지, 알림 센터
+ ┃ ┣ 📂services           # API 호출 함수 (서버 통신)
+ ┃ ┣ 📂store              # Zustand 전역 상태 관리
+ ┃ ┣ 📂types              # TypeScript 타입 & 네비게이션 파라미터 정의
+ ┃ ┗ 📂utils              # 공통 유틸 함수
+ ┣ 📜App.tsx
  ┣ 📜package.json
- ┣ 📜README.md
- ┣ 📜tsconfig.app.json
- ┣ 📜tsconfig.json
- ┣ 📜tsconfig.node.json
- ┗ 📜vite.config.ts
+ ┗ 📜tsconfig.json
 ```
 
 </details>
@@ -606,122 +489,48 @@
 
 <details align="left">
   <summary>
-    <strong>Backend 프로젝트 구조 -> 수정 예정</strong>
+    <strong>Backend 프로젝트 구조 (마이크로서비스)</strong>
   </summary>
 
 ```
-📦backend
- ┣ 📂gradle
- ┃ ┗ 📂wrapper
- ┣ 📂src
- ┃ ┣ 📂main
- ┃ ┃ ┣ 📂java
- ┃ ┃ ┃ ┗ 📂com
- ┃ ┃ ┃ ┃ ┗ 📂ssafy
- ┃ ┃ ┃ ┃ ┃ ┗ 📂arnnect
- ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂artwork
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂application
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂dto
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂request
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂response
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂service
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂domain
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂entity
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂presentation
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂controller
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂repository
- ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂auth
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂application
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂dto
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂request
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂response
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂service
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂jwt
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂presentation
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂controller
- ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂collectbook
- ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂comment
- ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂fanletter
- ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂follow
- ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂member
- ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂review
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ └── (application / domain / presentation / repository 동일 구조)
- ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂preference
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂application
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂dto
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂service
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂vo
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂batch
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂config
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂job
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂domain
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂presentation
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂controller
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂repository
- ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂remind
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂presentation
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂controller
- ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂common
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂config
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂exception
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂file
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂logs
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📂response
- ┃ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂util
- ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📂security
- ┃ ┃ ┗ 📂resources
- ┃ ┗ 📂test
- ┃ ┃ ┗ 📂java
- ┣ 📜.gitattributes
- ┣ 📜.gitignore
- ┣ 📜build.gradle
+📦enco-backend
  ┣ 📜Dockerfile
- ┣ 📜gradlew
- ┣ 📜gradlew.bat
- ┣ 📜README.md
- ┗ 📜settings.gradle
-```
-
-</details>
-
-### 🤖 AI
-
-<details align="left">
-  <summary>
-    <strong>AI 프로젝트 구조 -> 수정 예정</strong>
-  </summary>
-
-```
-📦AI
- ┣ 📂app
- ┃ ┣ 📂models
- ┃ ┃ ┣ 📜__init__.py
- ┃ ┃ ┣ 📜loader.py               # 데이터를 로드
- ┃ ┃ ┣ 📜sasrec_twotower.py      # TwoTower 모델
- ┃ ┃ ┗ 📜README.md
- ┃ ┗ 📂utils
- ┃ ┃ ┣ 📜__init__.py
- ┃ ┃ ┣ 📜chroma_store.py         # chromaDB 저장 로직
- ┃ ┃ ┣ 📜clip_embedder.py        # 작품 임베딩 벡터
- ┃ ┃ ┣ 📜config.py               # 환경 설정
- ┃ ┃ ┣ 📜item_vector_table.py    # 아이템 벡터 저장 테이블
- ┃ ┃ ┣ 📜mapping_store.py        # idx <=> artwork 맵핑
- ┃ ┃ ┣ 📜recommender.py          # 추천 시스템
- ┃ ┃ ┗ 📜schemas.py              # chromaDB 데이터 형식
- ┣ 📂artifacts                   # ⚠️ 런타임 필수 아티팩트
- ┃ ┣ 📂checkpoints
- ┃ ┃ ┣ 📜BEST_SASRec_model.pth
- ┃ ┃ ┗ 📜BEST_BestRecommend_model.pth
- ┃ ┣ 📂mappings
- ┃ ┃ ┣ 📜piece_index.json
- ┃ ┃ ┗ 📜idx_to_piece.json
- ┃ ┣ 📂chroma_db                 # ChromaDB 영속 데이터
- ┃ ┣ 📜item_vectors.bin          # 아이템 임베딩 벡터
- ┃ ┗ 📜item_vectors.meta.json
- ┣ 📜Dockerfile                  # 컨테이너 이미지 빌드 설정
- ┣ 📜bentofile.yaml              # BentoML 서비스 정의
- ┣ 📜requirements.txt            # Python 의존성
- ┗ 📜service.py                  # BentoML 서비스 엔트리포인트
+ ┣ 📜docker-compose-local.yml
+ ┃
+ ┣ 📂apigateway                     # Spring Cloud Gateway (포트 8081)
+ ┃ ┗ 📂src/main/java/.../apigateway
+ ┃   ┗ 📂config
+ ┃     ┗ 📜AuthorizationHeaderFilter.java  # JWT 토큰 검증 및 헤더 전파
+ ┃
+ ┣ 📂auth                           # 인증 & 그룹 관리 서비스 (포트 8082)
+ ┃ ┗ 📂src/main/java/.../auth
+ ┃   ┣ 📂domain
+ ┃   ┃ ┣ 📂group                    # 모임 생성·초대·설정·대시보드·회비정책
+ ┃   ┃ ┣ 📂point                    # 포인트 적립, 출석 이벤트
+ ┃   ┃ ┗ 📂user                     # 회원가입, 로그인, 마이페이지
+ ┃   ┣ 📂global                     # 공통 설정, 보안(JWT), 예외 처리
+ ┃   ┗ 📂infra                      # Kafka 이벤트, 외부 서비스 클라이언트
+ ┃
+ ┣ 📂payment                        # 결제 서비스 (포트 8083)
+ ┃ ┗ 📂src/main/java/.../payment
+ ┃   ┗ 📂domain
+ ┃     ┣ 📂account                  # 모임 계좌·카드 발급
+ ┃     ┣ 📂billing                  # 지출 내역, 영수증, 회비 청구, 대시보드
+ ┃     ┣ 📂card                     # 카드 관리
+ ┃     ┣ 📂onsite                   # 현장(QR) 결제
+ ┃     ┣ 📂transaction              # 거래 내역 조회
+ ┃     ┗ 📂vote                     # 지출 투표
+ ┃
+ ┣ 📂chat                           # 채팅 & AI 챗봇 서비스 (포트 8084)
+ ┃ ┗ 📂src/main/java/.../chat
+ ┃   ┣ 📂chatbot                    # AI 챗봇 (ChromaDB 벡터 검색 + LLM 연동)
+ ┃   ┣ 📂domain/chatroom            # 채팅방 관리 (MongoDB)
+ ┃   ┣ 📂message                    # 실시간 메시지 처리 (STOMP WebSocket)
+ ┃   ┗ 📂notification               # 푸시 알림 (Firebase FCM)
+ ┃
+ ┗ 📂travel                         # 여행 상품 추천 서비스 (포트 8085)
+   ┗ 📂src/main/java/.../travel
+     ┗ 📂domain/product             # 여행 상품 정보 조회·추천
 ```
 
 </details>
@@ -756,87 +565,119 @@
 
 ### Prerequisites
 
-- **Node.js** 22.17.0+
+- **Node.js** 22.11.0+
 - **Java** 17
-- **Python** 3.9+
 - **Docker** 최신 버전
+- **Android Studio** (React Native Android 빌드용)
 - **MySQL** 8.0
+- **MongoDB** 7.0
 - **Redis** 7.4
 
 ### Installation & Running
 
-#### 1️⃣ Frontend
+#### 1️⃣ Frontend (React Native)
 
 ```bash
-cd FE
+cd enco-frontend
 npm install
-npm run dev
+
+# Android 실행
+npm run android
+
+# Metro 번들러만 실행
+npm run start
 ```
 
-#### 2️⃣ Backend
+#### 2️⃣ Backend (각 마이크로서비스별 실행)
 
 ```bash
-cd BE
-./gradlew build
+# API Gateway
+cd enco-backend/apigateway
+./gradlew bootRun
+
+# Auth Service
+cd enco-backend/auth
+./gradlew bootRun
+
+# Payment Service
+cd enco-backend/payment
+./gradlew bootRun
+
+# Chat Service
+cd enco-backend/chat
+./gradlew bootRun
+
+# Travel Service
+cd enco-backend/travel
 ./gradlew bootRun
 ```
 
-#### 3️⃣ AI Server
+#### 3️⃣ Docker Compose (로컬 인프라)
 
 ```bash
-cd AI
-docker build -t arnnect-reco:latest .
-docker run --gpus all -p 8000:8000 arnnect-reco:latest
+cd enco-backend
+docker compose -f docker-compose-local.yml up -d
 ```
 
 ### Environment Variables
 
-#### Frontend (.env)
+#### Frontend (`.env` 또는 config 파일)
 ```bash
-VITE_API_BASE_URL=http://localhost:8080/api/v1
-VITE_USE_MOCK=false
+API_BASE_URL=http://<서버IP>/api/v1
 ```
 
-#### Backend (application.yml)
+#### Backend (`application.yml` 환경 변수)
 ```yaml
-spring:
-  datasource:
-    url: jdbc:mysql://localhost:3306/arnnect
-    username: your_username
-    password: your_password
-  data:
-    redis:
-      host: localhost
-      port: 6379
-jwt:
-  secret: your_jwt_secret
+# Auth Service 예시
+AUTH_DB_HOST: localhost
+AUTH_DB_PORT: 3306
+AUTH_DB_NAME: enco_auth
+DB_USERNAME: your_username
+MYSQL_ROOT_PASSWORD: your_password
+REDIS_HOST: localhost
+REDIS_PORT: 6379
+KAFKA_BOOTSTRAP_SERVERS: localhost:9092
+JWT_SECRET: your_jwt_secret
+AUTH_SERVICE_PORT: 8082
+PAYMENT_SERVICE_HOST: localhost
+PAYMENT_SERVICE_PORT: 8083
+CHAT_SERVICE_HOST: localhost
+CHAT_SERVICE_PORT: 8084
 ```
 
-#### AI (.env)
-```bash
-ARTIFACTS_DIR=/workspace/artifacts
-CHROMA_DIR=/workspace/artifacts/chroma_db
-DEVICE=cuda:0
-```
+> 자세한 포팅 절차 및 환경 변수 목록은 `exec/porting-manual.md`를 참고하세요.
 
 ---
 
 ## 📝 주요 기술적 특징
 
 ### 🔐 보안
-- 작성 예정
+- **JWT 기반 무상태 인증**: Access Token(3시간) + Refresh Token(14일) 이중 구조로 보안성과 UX 모두 확보
+- **Spring Cloud Gateway 중앙 인가**: API Gateway에서 JWT 검증 후 사용자 ID를 헤더로 전파, 각 서비스는 인증 로직 없이 헤더만 신뢰
+- **PIN 번호 인증**: 결제 및 주요 액션에 추가 PIN 인증 적용
+- **Encrypted Storage**: 민감 정보(토큰 등)는 react-native-encrypted-storage로 디바이스에 안전하게 저장
 
 ### 🚀 성능 최적화
-- 작성 예정
+- **Redis 캐싱**: 세션 및 자주 조회되는 데이터 캐싱으로 DB 부하 감소
+- **Apache Kafka 비동기 이벤트**: 모임 생성 시 채팅방 자동 생성 등 서비스 간 결합을 Kafka 이벤트로 느슨하게 처리
+- **MongoDB for Chat**: 채팅 메시지, 알림 등 비정형·고빈도 데이터는 MongoDB에 저장하여 유연한 스키마와 높은 쓰기 성능 확보
+- **MinIO 오브젝트 스토리지**: 영수증 이미지 등 대용량 파일은 MinIO에 별도 저장
 
-### 🤖 AI/ML
-- 작성 예정
+### 🤖 AI 챗봇 (RAG 기반)
+- **ChromaDB 벡터 DB**: 모임 자산 내역, FAQ 등을 임베딩 벡터로 저장하여 의미 기반 검색 지원
+- **LLM 연동**: Embedding API + LLM API를 통해 사용자의 자연어 질문에 대해 RAG(Retrieval-Augmented Generation) 방식으로 답변 생성
+- **채팅 내 챗봇 통합**: 별도 화면 없이 그룹 채팅방 내에서 챗봇에게 질의 가능 (`BOT_QUESTION` / `BOT_ANSWER` 메시지 타입)
 
-### 🎨 3D 경험
-- 작성 예정
+### 💬 실시간 통신
+- **STOMP over WebSocket**: 채팅 메시지 전송·브로드캐스트, 읽음 처리 등 실시간 채팅 구현
+- **Firebase FCM**: 앱이 백그라운드 상태일 때도 미납 알림, 채팅 알림 등 푸시 알림 수신
+- **SSE (Server-Sent Events)**: 포그라운드 상태에서 실시간 알림 스트리밍
 
-### 📦 CI/CD
-- 작성 예정
+### 📦 CI/CD & 운영
+- **Jenkins Pipeline**: GitLab push 이벤트 트리거 → 빌드 → Docker 이미지 생성 → 배포 자동화
+- **n8n 워크플로우 자동화**: 회비 납부 마감일 기준으로 미납자에게 자동 알림 발송
+- **Grafana + Loki + Alloy**: Docker 컨테이너 로그 수집 및 대시보드로 서비스 모니터링
+- **마이크로서비스 독립 배포**: 서비스별 Docker Compose로 독립적인 배포 및 장애 격리
 
 ---
 
